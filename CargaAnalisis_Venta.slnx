@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CargaAnalisis_Venta.Data/CargaAnalisis_Venta.Data.csproj" />
+  <Project Path="CargaAnalisis_Venta.Load/CargaAnalisis_Venta.Load.csproj" Id="6493fa2e-eb4c-4319-a72c-bd085bb88f07" />
+</Solution>
